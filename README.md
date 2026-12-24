@@ -18,7 +18,7 @@ npx wrangler pages dev dist   # xem thử đúng cách Cloudflare phục vụ
 | Chữ trên trang, quyền riêng tư, hỗ trợ | `content/pages.json` |
 | Giao diện | `src/site.css` |
 | Ảnh | `tools/make-images.py`, đọc hình gốc trong `/home/pc/assets`, ghi vào `src/img/` |
-| Font | `tools/make-fonts.py`. **Phải chạy lại khi sửa chữ tiếng Nhật, Hàn, Trung**, vì font chỉ chứa những chữ đang dùng |
+| Font | `uv run --with fonttools --with brotli python tools/make-fonts.py /home/pc/assets/dress-up-studio-store/fonts /home/pc/assets/dress-up-studio-store/fonts`. **Phải chạy lại khi sửa chữ tiếng Nhật, Hàn, Trung**, vì font chỉ chứa những chữ đang dùng |
 
 - `/privacy.html` và `/support.html` là địa chỉ App Store đang trỏ tới. Cloudflare chuyển chúng sang `/privacy` và `/support`; đừng đổi tên hai trang này. Link cũ kiểu `/privacy.html#vi` được `src/legacy-hash.js` đưa tới `/vi/privacy`.
 - `dist/_headers` đặt cache và CSP: không script, font hay ảnh từ ngoài. Thêm dịch vụ ngoài thì phải sửa CSP trong `build.py`, và sửa cả trang quyền riêng tư.
