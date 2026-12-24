@@ -1,0 +1,21 @@
+{
+ "name": "Pimolu World",
+ "short_name": "Pimolu World",
+ "description": "Pimolu World is a gentle 3D game for young children. Dress up Bibi and Mai, try some makeup, then decorate a cozy room of your own.",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#6a48d7",
+ "theme_color": "#6a48d7",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

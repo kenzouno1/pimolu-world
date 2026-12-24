@@ -1,0 +1,1458 @@
+{
+ "en": {
+  "home": {
+   "h1": "Princess dress up and doll house game",
+   "lead": "Pimolu World is a gentle 3D game for young children. Dress up Bibi and Mai, try some makeup, then decorate a cozy room of your own.",
+   "get": "Get it on the App Store",
+   "soon": "Coming soon to the App Store",
+   "features": {
+    "dress": [
+     "Princess dress up",
+     "Mix dresses, tops, skirts, shoes and hairstyles, then change every color, even to rainbow or glitter."
+    ],
+    "makeup": [
+     "Makeup and nail salon",
+     "Lip color, blush, eye shadow, lashes, face stickers and nails. Wipe it off and start again any time."
+    ],
+    "room": [
+     "Decorate your doll house",
+     "Fill three rooms with furniture, wallpaper, floors and wall stickers, or start from a ready-made room."
+    ],
+    "accessories": [
+     "Lots of cute accessories",
+     "Hats, hair clips, necklaces, bags and glasses. Wear several at once."
+    ],
+    "friends": [
+     "Plush friends to hug",
+     "Mochi, Suri and Bơ are soft, sweet and always happy to get a hug."
+    ],
+    "dance": [
+     "Dance and take pictures",
+     "Dance among petals, snow or bubbles, strike a pose and add stickers to the picture."
+    ]
+   },
+   "sleep": [
+    "Bedtime too",
+    "Tuck your character in, dim the lights and listen to a lullaby."
+   ],
+   "parents": {
+    "title": "For parents",
+    "points": [
+     "No ads and no account",
+     "No data collection: everything stays on your device",
+     "Plays without an internet connection",
+     "Eight languages",
+     "A parent gate before photo permission and sharing"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "Puffy princess dress",
+   "dress_06": "Butterfly fairy dress",
+   "dress_02": "Sparkly star party dress",
+   "dress_07": "Country apron dress",
+   "dress_04": "Denim overalls",
+   "top_02": "Rainbow sweater"
+  },
+  "privacy": {
+   "title": "Privacy Policy",
+   "date": "Pimolu World for iPhone and iPad · Effective December 24, 2026",
+   "sections": [
+    [
+     "In short",
+     "Pimolu World does not collect any data. There are no ads, no analytics, no tracking and no accounts. The game works without an internet connection and does not send anything to us or to anyone else."
+    ],
+    [
+     "What is kept on your device",
+     [
+      "Outfits, makeup and favorites",
+      "Decorated rooms, with a small preview picture of each",
+      "The chosen language and the sound setting",
+      "This information is stored only so the game can continue where your child left off. We cannot see it."
+     ]
+    ],
+    [
+     "Pictures",
+     [
+      "Pictures show only the characters in the game. The app does not use the camera, the microphone or your location.",
+      "The first time a picture is saved, a parent gate appears, then iOS asks for permission to add to Photos. After you allow it, later pictures are saved without asking again.",
+      "This permission only lets the app add pictures. It cannot see the other photos on your device.",
+      "You can turn the permission off at any time in the iOS Settings app.",
+      "Sharing a picture always asks a parent first. If you share one, the app or person you choose will receive it."
+     ]
+    ],
+    [
+     "What Apple may handle",
+     "If you use iCloud Photos or device backups, Apple stores your pictures and the saved game data as part of those services. If you chose in iOS to share analytics with app developers, Apple may show us crash reports and usage totals that do not identify you. Apple’s own privacy policy covers this."
+    ],
+    [
+     "Deleting your data",
+     "Delete the app to remove its saved data from the device. Pictures already in Photos stay there until you delete them, and older device backups are managed in your Apple settings."
+    ],
+    [
+     "Children",
+     "The game is made for young children. We do not ask for a name, age, email address or any other personal information, and the game has no chat and no links to websites."
+    ],
+    [
+     "If you write to us",
+     "If you send an email to {mail}, we receive your address and your message. We use them only to reply to you, and you can ask us to delete them. Please do not send personal information about your child."
+    ],
+    [
+     "Changes",
+     "If this policy changes, we will update this page and the date above."
+    ]
+   ]
+  },
+  "support": {
+   "title": "Support",
+   "date": "Pimolu World for iPhone and iPad · Requires iOS 15 or later",
+   "sections": [
+    [
+     "Contact us",
+     "Questions, problems or ideas? Write to {mail}. It helps to tell us your device model, your iOS version and what happened just before the problem."
+    ],
+    [
+     "There is no sound",
+     "Check the sound button in the game, turn up the volume and check that the device is not in silent mode."
+    ],
+    [
+     "A picture was not saved",
+     "Open the iOS Settings app, find Pimolu World and allow it to add to Photos. Also check that the device has free space."
+    ],
+    [
+     "Are outfits and rooms kept?",
+     "Yes, they are saved on the device automatically. They do not move between devices by themselves, and deleting the app deletes them."
+    ],
+    [
+     "How do I change the language?",
+     "Tap the language button in the game and choose one of the eight languages."
+    ],
+    [
+     "The game is slow or the device gets warm",
+     "Close other apps, let the device cool down and open the game again."
+    ],
+    [
+     "Why is there a multiplication question?",
+     "It is a parent gate. It keeps young children from giving photo permission or sharing pictures on their own. After three wrong answers it closes, and you can simply open it again."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "Language",
+   "pause": "Pause motion",
+   "pick": "Pick an outfit for Bibi",
+   "hands": [
+    "Big buttons, very little text",
+    "Made for children who are still learning to read."
+   ],
+   "faq": "Questions from parents",
+   "q": [
+    [
+     "Which devices does it run on?",
+     "iPhone and iPad with iOS 15 or later."
+    ],
+    [
+     "Does it need the internet?",
+     "No. The game plays without an internet connection."
+    ],
+    [
+     "Do you collect any data about my child?",
+     "No. There are no ads, no analytics, no tracking and no accounts. Outfits, rooms and pictures stay on your device."
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi in a pink princess dress and a crown, waving both hands",
+    "mai": "Mai in a heart T-shirt and a pink skirt, jumping for joy",
+    "makeup": "Close-up of a character in the game with purple eye shadow, long lashes, a rainbow sticker and heart stickers",
+    "room": "A pink room seen from above with a bed, wardrobe, sofa, lamps and plush friends",
+    "stylish": "Bibi in a straw hat, heart sunglasses, a necklace and a cat bag",
+    "dance": "Bibi doing a ballet dance in a rainbow sweater and bunny ears",
+    "night": "Bibi asleep under a starry blanket next to a teddy bear, with the lamp glowing",
+    "ipad": "The dress-up screen of the game on iPad",
+    "iphone": "The makeup screen of the game on iPhone",
+    "mochi": "Mochi, a cream kitten plush with a leaf on its head",
+    "suri": "Suri, a purple bunny plush with a yellow scarf",
+    "bo": "Bơ, a brown bear plush with an avocado tummy"
+   }
+  }
+ },
+ "vi": {
+  "home": {
+   "h1": "Trò chơi thay đồ công chúa và trang trí nhà búp bê",
+   "lead": "Pimolu World là trò chơi 3D nhẹ nhàng cho các bạn nhỏ. Thay đồ cho Bibi và Mai, thử trang điểm, rồi tự tay trang trí căn phòng của mình.",
+   "get": "Tải trên App Store",
+   "soon": "Sắp có trên App Store",
+   "features": {
+    "dress": [
+     "Thay đồ công chúa",
+     "Phối đầm, áo, váy, giày và kiểu tóc, rồi đổi màu tuỳ thích, có cả màu cầu vồng và nhũ lấp lánh."
+    ],
+    "makeup": [
+     "Trang điểm và sơn móng",
+     "Son, má hồng, phấn mắt, mi, sticker mặt và sơn móng. Lau đi rồi làm lại lúc nào cũng được."
+    ],
+    "room": [
+     "Trang trí nhà búp bê",
+     "Bày ba căn phòng bằng đồ nội thất, giấy tường, sàn và sticker, hoặc bắt đầu từ phòng mẫu."
+    ],
+    "accessories": [
+     "Thật nhiều phụ kiện xinh",
+     "Mũ, kẹp tóc, vòng cổ, túi và kính. Đeo nhiều món cùng lúc."
+    ],
+    "friends": [
+     "Ôm các bạn thú bông",
+     "Mochi, Suri và Bơ mềm mại, dễ thương và lúc nào cũng thích được ôm."
+    ],
+    "dance": [
+     "Nhảy múa và chụp ảnh",
+     "Nhảy giữa cánh hoa, tuyết hoặc bong bóng, tạo dáng rồi dán sticker lên ảnh."
+    ]
+   },
+   "sleep": [
+    "Có cả giờ đi ngủ",
+    "Đắp chăn cho nhân vật, đèn dịu xuống và nghe nhạc ru."
+   ],
+   "parents": {
+    "title": "Dành cho bố mẹ",
+    "points": [
+     "Không quảng cáo, không cần tài khoản",
+     "Không thu thập dữ liệu: mọi thứ nằm trên máy",
+     "Chơi được khi không có mạng",
+     "Tám thứ tiếng",
+     "Có cổng phụ huynh trước khi xin quyền ảnh và chia sẻ"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "Đầm công chúa nhiều tầng",
+   "dress_06": "Đầm nàng tiên cánh bướm",
+   "dress_02": "Đầm tiệc sao lấp lánh",
+   "dress_07": "Váy tạp dề đồng quê",
+   "dress_04": "Bộ yếm jean",
+   "top_02": "Áo len cầu vồng"
+  },
+  "privacy": {
+   "title": "Chính sách quyền riêng tư",
+   "date": "Pimolu World cho iPhone và iPad · Có hiệu lực từ ngày 24 tháng 12 năm 2026",
+   "sections": [
+    [
+     "Tóm tắt",
+     "Pimolu World không thu thập dữ liệu nào. Không quảng cáo, không phân tích hành vi, không theo dõi, không tài khoản. Trò chơi chạy được khi không có mạng và không gửi gì cho chúng tôi hay cho bất kỳ ai khác."
+    ],
+    [
+     "Những gì được lưu trên máy",
+     [
+      "Bộ đồ, kiểu trang điểm và các bộ yêu thích",
+      "Các căn phòng đã trang trí, kèm một ảnh xem trước nhỏ của mỗi phòng",
+      "Ngôn ngữ đã chọn và cài đặt âm thanh",
+      "Những thông tin này chỉ để bé chơi tiếp từ chỗ đang dở. Chúng tôi không xem được."
+     ]
+    ],
+    [
+     "Ảnh chụp",
+     [
+      "Ảnh chỉ có nhân vật trong trò chơi. Ứng dụng không dùng máy ảnh, micro hay vị trí.",
+      "Lần đầu lưu ảnh, cổng phụ huynh hiện ra, sau đó iOS hỏi quyền thêm ảnh vào ứng dụng Ảnh. Khi bạn đã cho phép, các ảnh sau được lưu mà không hỏi lại.",
+      "Quyền này chỉ cho phép thêm ảnh. Ứng dụng không xem được các ảnh khác trên máy.",
+      "Bạn có thể tắt quyền này bất cứ lúc nào trong ứng dụng Cài đặt của iOS.",
+      "Chia sẻ ảnh luôn phải qua cổng phụ huynh. Nếu bạn chia sẻ, ứng dụng hoặc người bạn chọn sẽ nhận được ảnh đó."
+     ]
+    ],
+    [
+     "Phần Apple có thể xử lý",
+     "Nếu bạn dùng Ảnh iCloud hoặc sao lưu thiết bị, Apple lưu ảnh và dữ liệu trò chơi trong các dịch vụ đó. Nếu bạn đã chọn chia sẻ dữ liệu phân tích với nhà phát triển trong iOS, Apple có thể cho chúng tôi xem báo cáo lỗi và số liệu tổng hợp không nhận ra bạn là ai. Phần này theo chính sách quyền riêng tư của Apple."
+    ],
+    [
+     "Xoá dữ liệu",
+     "Xoá ứng dụng là xoá dữ liệu đã lưu của trò chơi trên máy. Ảnh đã nằm trong ứng dụng Ảnh vẫn còn cho đến khi bạn xoá, và các bản sao lưu cũ được quản lý trong cài đặt Apple của bạn."
+    ],
+    [
+     "Trẻ em",
+     "Trò chơi được làm cho trẻ nhỏ. Chúng tôi không hỏi tên, tuổi, email hay thông tin cá nhân nào khác. Trò chơi không có trò chuyện và không có liên kết ra trang web."
+    ],
+    [
+     "Khi bạn viết thư cho chúng tôi",
+     "Nếu bạn gửi email tới {mail}, chúng tôi nhận được địa chỉ và nội dung thư của bạn. Chúng tôi chỉ dùng để trả lời, và bạn có thể yêu cầu xoá. Xin đừng gửi thông tin cá nhân của bé."
+    ],
+    [
+     "Thay đổi",
+     "Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên."
+    ]
+   ]
+  },
+  "support": {
+   "title": "Hỗ trợ",
+   "date": "Pimolu World cho iPhone và iPad · Cần iOS 15 trở lên",
+   "sections": [
+    [
+     "Liên hệ",
+     "Bạn có câu hỏi, gặp lỗi hay muốn góp ý? Hãy viết tới {mail}. Bạn nên cho biết đời máy, phiên bản iOS và việc vừa làm ngay trước khi gặp lỗi."
+    ],
+    [
+     "Không có tiếng",
+     "Xem lại nút âm thanh trong trò chơi, tăng âm lượng và kiểm tra máy có đang ở chế độ im lặng không."
+    ],
+    [
+     "Ảnh không được lưu",
+     "Mở ứng dụng Cài đặt của iOS, tìm Pimolu World và cho phép thêm vào Ảnh. Kiểm tra thêm xem máy còn chỗ trống không."
+    ],
+    [
+     "Bộ đồ và căn phòng có được giữ lại không?",
+     "Có, tất cả tự lưu trên máy. Dữ liệu không tự chuyển sang máy khác, và xoá ứng dụng là xoá luôn dữ liệu."
+    ],
+    [
+     "Đổi ngôn ngữ thế nào?",
+     "Chạm nút ngôn ngữ trong trò chơi rồi chọn một trong tám thứ tiếng."
+    ],
+    [
+     "Trò chơi chậm hoặc máy bị nóng",
+     "Đóng các ứng dụng khác, để máy nguội rồi mở lại trò chơi."
+    ],
+    [
+     "Vì sao có câu hỏi phép nhân?",
+     "Đó là cổng phụ huynh, để bé không tự cấp quyền ảnh hay tự chia sẻ ảnh. Sai ba lần thì cổng đóng lại, bạn chỉ cần mở lại."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "Ngôn ngữ",
+   "pause": "Dừng chuyển động",
+   "pick": "Chọn bộ đồ cho Bibi",
+   "hands": [
+    "Nút to, rất ít chữ",
+    "Hợp với bé đang tập đọc."
+   ],
+   "faq": "Bố mẹ hay hỏi",
+   "q": [
+    [
+     "Chơi được trên máy nào?",
+     "iPhone và iPad chạy iOS 15 trở lên."
+    ],
+    [
+     "Có cần mạng không?",
+     "Không. Trò chơi chạy được khi không có mạng."
+    ],
+    [
+     "Có thu thập dữ liệu của bé không?",
+     "Không. Không quảng cáo, không phân tích hành vi, không theo dõi, không tài khoản. Bộ đồ, căn phòng và ảnh chỉ nằm trên máy."
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi mặc đầm công chúa hồng, đội vương miện và vẫy hai tay",
+    "mai": "Mai mặc áo phông trái tim, váy hồng và nhảy lên vui sướng",
+    "makeup": "Cận mặt nhân vật trong trò chơi với phấn mắt tím, mi dài, sticker cầu vồng và trái tim",
+    "room": "Căn phòng hồng nhìn từ trên cao, có giường, tủ, ghế sofa, đèn và các bạn thú bông",
+    "stylish": "Bibi đội mũ rơm, đeo kính trái tim, vòng cổ và túi mèo",
+    "dance": "Bibi múa ba lê với áo len cầu vồng và băng đô tai thỏ",
+    "night": "Bibi ngủ trong chăn hình sao cạnh gấu bông, bên ngọn đèn ấm",
+    "ipad": "Màn thay đồ của trò chơi trên iPad",
+    "iphone": "Màn trang điểm của trò chơi trên iPhone",
+    "mochi": "Mochi, mèo bông màu kem có chiếc lá trên đầu",
+    "suri": "Suri, thỏ bông tím quàng khăn vàng",
+    "bo": "Bơ, gấu bông nâu có bụng quả bơ"
+   }
+  }
+ },
+ "es": {
+  "home": {
+   "h1": "Juego de vestir princesas y decorar tu casa de muñecas",
+   "lead": "Pimolu World es un juego 3D tranquilo para los más pequeños. Viste a Bibi y a Mai, prueba el maquillaje y decora tu propia habitación.",
+   "get": "Descárgalo en el App Store",
+   "soon": "Muy pronto en el App Store",
+   "features": {
+    "dress": [
+     "Vestir princesas",
+     "Combina vestidos, camisetas, faldas, zapatos y peinados, y cambia todos los colores, incluso a arcoíris o purpurina."
+    ],
+    "makeup": [
+     "Maquillaje y uñas",
+     "Pintalabios, colorete, sombra, pestañas, pegatinas para la cara y uñas. Se borra y se empieza de nuevo cuando quieras."
+    ],
+    "room": [
+     "Decora tu casa de muñecas",
+     "Llena tres habitaciones con muebles, papel pintado, suelos y pegatinas, o empieza con una ya preparada."
+    ],
+    "accessories": [
+     "Muchos accesorios bonitos",
+     "Gorros, pinzas, collares, bolsos y gafas. Lleva varios a la vez."
+    ],
+    "friends": [
+     "Peluches para abrazar",
+     "Mochi, Suri y Bơ son suaves, dulces y siempre quieren un abrazo."
+    ],
+    "dance": [
+     "Baila y haz fotos",
+     "Baila entre pétalos, nieve o burbujas, elige una pose y añade pegatinas a la foto."
+    ]
+   },
+   "sleep": [
+    "También hora de dormir",
+    "Arropa a tu personaje, baja la luz y escucha una nana."
+   ],
+   "parents": {
+    "title": "Para madres y padres",
+    "points": [
+     "Sin anuncios y sin cuenta",
+     "Sin recopilar datos: todo se queda en el dispositivo",
+     "Se juega sin conexión a internet",
+     "Ocho idiomas",
+     "Control para adultos antes del permiso de fotos y de compartir"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "Vestido de princesa",
+   "dress_06": "Vestido de hada mariposa",
+   "dress_02": "Vestido de fiesta con estrellas",
+   "dress_07": "Vestido con delantal",
+   "dress_04": "Peto vaquero",
+   "top_02": "Jersey arcoíris"
+  },
+  "privacy": {
+   "title": "Política de privacidad",
+   "date": "Pimolu World para iPhone y iPad · En vigor desde el 24 de diciembre de 2026",
+   "sections": [
+    [
+     "En resumen",
+     "Pimolu World no recopila ningún dato. No hay anuncios, análisis de uso, seguimiento ni cuentas. El juego funciona sin conexión a internet y no nos envía nada, ni a nosotros ni a nadie."
+    ],
+    [
+     "Lo que se guarda en el dispositivo",
+     [
+      "Conjuntos, maquillaje y favoritos",
+      "Las habitaciones decoradas, con una pequeña imagen de cada una",
+      "El idioma elegido y el ajuste de sonido",
+      "Se guarda solo para poder seguir jugando donde se dejó. Nosotros no podemos verlo."
+     ]
+    ],
+    [
+     "Fotos",
+     [
+      "Las fotos muestran solo a los personajes del juego. La app no usa la cámara, el micrófono ni la ubicación.",
+      "La primera vez que se guarda una foto aparece un control para adultos y después iOS pide permiso para añadirla a Fotos. Una vez concedido, las siguientes se guardan sin volver a preguntar.",
+      "Este permiso solo permite añadir fotos. La app no puede ver las demás fotos del dispositivo.",
+      "Puedes quitar el permiso cuando quieras en los Ajustes de iOS.",
+      "Para compartir una foto siempre hay que pasar el control para adultos. Si la compartes, la recibirá la app o la persona que elijas."
+     ]
+    ],
+    [
+     "Lo que puede gestionar Apple",
+     "Si usas Fotos en iCloud o copias de seguridad, Apple guarda las fotos y los datos del juego como parte de esos servicios. Si en iOS aceptaste compartir análisis con los desarrolladores, Apple puede mostrarnos informes de fallos y totales de uso que no te identifican. Todo ello se rige por la política de privacidad de Apple."
+    ],
+    [
+     "Borrar los datos",
+     "Al eliminar la app se borran sus datos del dispositivo. Las fotos que ya están en Fotos permanecen hasta que las borres, y las copias de seguridad antiguas se gestionan en tus ajustes de Apple."
+    ],
+    [
+     "Niños y niñas",
+     "El juego está hecho para la primera infancia. No pedimos nombre, edad, correo ni ningún otro dato personal. No hay chat ni enlaces a páginas web."
+    ],
+    [
+     "Si nos escribes",
+     "Si envías un correo a {mail}, recibimos tu dirección y tu mensaje. Solo los usamos para responderte y puedes pedirnos que los borremos. No envíes datos personales de tu hijo o hija, por favor."
+    ],
+    [
+     "Cambios",
+     "Si esta política cambia, actualizaremos esta página y la fecha de arriba."
+    ]
+   ]
+  },
+  "support": {
+   "title": "Ayuda",
+   "date": "Pimolu World para iPhone y iPad · Requiere iOS 15 o posterior",
+   "sections": [
+    [
+     "Contacto",
+     "¿Tienes preguntas, problemas o ideas? Escribe a {mail}. Nos ayuda saber el modelo del dispositivo, la versión de iOS y qué pasó justo antes del problema."
+    ],
+    [
+     "No hay sonido",
+     "Revisa el botón de sonido del juego, sube el volumen y comprueba que el dispositivo no esté en silencio."
+    ],
+    [
+     "No se guardó una foto",
+     "Abre los Ajustes de iOS, busca Pimolu World y permite que añada a Fotos. Comprueba también que quede espacio libre."
+    ],
+    [
+     "¿Se conservan los conjuntos y las habitaciones?",
+     "Sí, se guardan solos en el dispositivo. No pasan por sí mismos a otro dispositivo, y al eliminar la app se borran."
+    ],
+    [
+     "¿Cómo cambio el idioma?",
+     "Toca el botón de idioma en el juego y elige uno de los ocho idiomas."
+    ],
+    [
+     "El juego va lento o el dispositivo se calienta",
+     "Cierra otras apps, deja que se enfríe y vuelve a abrir el juego."
+    ],
+    [
+     "¿Por qué aparece una multiplicación?",
+     "Es un control para adultos. Evita que los más pequeños den permiso a las fotos o las compartan sin ayuda. Tras tres errores se cierra, y basta con abrirlo de nuevo."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "Idioma",
+   "pause": "Detener el movimiento",
+   "pick": "Elige un conjunto para Bibi",
+   "hands": [
+    "Botones grandes, muy poco texto",
+    "Para quienes aún aprenden a leer."
+   ],
+   "faq": "Preguntas de las familias",
+   "q": [
+    [
+     "¿En qué dispositivos funciona?",
+     "En iPhone y iPad con iOS 15 o posterior."
+    ],
+    [
+     "¿Necesita internet?",
+     "No. Se juega sin conexión a internet."
+    ],
+    [
+     "¿Recopiláis datos de mi hijo o hija?",
+     "No. No hay anuncios, análisis de uso, seguimiento ni cuentas. Los conjuntos, las habitaciones y las fotos se quedan en el dispositivo."
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi con un vestido rosa de princesa y una corona, saludando con las dos manos",
+    "mai": "Mai con una camiseta de corazón y una falda rosa, saltando de alegría",
+    "makeup": "Primer plano de un personaje del juego con sombra violeta, pestañas largas y pegatinas de arcoíris y corazones",
+    "room": "Una habitación rosa vista desde arriba con cama, armario, sofá, lámparas y peluches",
+    "stylish": "Bibi con sombrero de paja, gafas de corazón, collar y un bolso de gatito",
+    "dance": "Bibi bailando ballet con un jersey arcoíris y orejas de conejo",
+    "night": "Bibi dormida bajo una manta de estrellas junto a un osito, con la lámpara encendida",
+    "ipad": "La pantalla de vestir del juego en un iPad",
+    "iphone": "La pantalla de maquillaje del juego en un iPhone",
+    "mochi": "Mochi, un gatito de peluche color crema con una hoja en la cabeza",
+    "suri": "Suri, una conejita de peluche violeta con bufanda amarilla",
+    "bo": "Bơ, un osito de peluche marrón con barriga de aguacate"
+   }
+  }
+ },
+ "pt-BR": {
+  "home": {
+   "h1": "Jogo de vestir princesas e decorar a casa de boneca",
+   "lead": "Pimolu World é um jogo 3D tranquilo para crianças pequenas. Vista a Bibi e a Mai, experimente a maquiagem e decore o seu próprio quarto.",
+   "get": "Baixe na App Store",
+   "soon": "Em breve na App Store",
+   "features": {
+    "dress": [
+     "Vestir princesas",
+     "Combine vestidos, blusas, saias, sapatos e penteados e mude todas as cores, até para arco-íris ou glitter."
+    ],
+    "makeup": [
+     "Maquiagem e unhas",
+     "Batom, blush, sombra, cílios, adesivos para o rosto e unhas. É só limpar e começar de novo."
+    ],
+    "room": [
+     "Decore a casa de boneca",
+     "Encha três quartos com móveis, papel de parede, pisos e adesivos, ou comece com um quarto pronto."
+    ],
+    "accessories": [
+     "Muitos acessórios fofos",
+     "Chapéus, presilhas, colares, bolsas e óculos. Use vários ao mesmo tempo."
+    ],
+    "friends": [
+     "Amigos de pelúcia para abraçar",
+     "Mochi, Suri e Bơ são macios, fofos e sempre querem um abraço."
+    ],
+    "dance": [
+     "Dance e tire fotos",
+     "Dance entre pétalas, neve ou bolhas, faça uma pose e coloque adesivos na foto."
+    ]
+   },
+   "sleep": [
+    "Hora de dormir também",
+    "Cubra a personagem, diminua a luz e ouça uma canção de ninar."
+   ],
+   "parents": {
+    "title": "Para os pais",
+    "points": [
+     "Sem anúncios e sem conta",
+     "Sem coleta de dados: tudo fica no aparelho",
+     "Funciona sem internet",
+     "Oito idiomas",
+     "Verificação para adultos antes da permissão de fotos e de compartilhar"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "Vestido de princesa",
+   "dress_06": "Vestido de fada borboleta",
+   "dress_02": "Vestido de festa com estrelas",
+   "dress_07": "Vestido com avental",
+   "dress_04": "Macacão jeans",
+   "top_02": "Suéter arco-íris"
+  },
+  "privacy": {
+   "title": "Política de Privacidade",
+   "date": "Pimolu World para iPhone e iPad · Em vigor desde 24 de dezembro de 2026",
+   "sections": [
+    [
+     "Em resumo",
+     "O Pimolu World não coleta nenhum dado. Não há anúncios, análise de uso, rastreamento nem contas. O jogo funciona sem internet e não envia nada para nós nem para ninguém."
+    ],
+    [
+     "O que fica guardado no aparelho",
+     [
+      "Looks, maquiagem e favoritos",
+      "Os quartos decorados, com uma pequena imagem de cada um",
+      "O idioma escolhido e o ajuste de som",
+      "Isso serve apenas para continuar a brincadeira de onde parou. Nós não conseguimos ver."
+     ]
+    ],
+    [
+     "Fotos",
+     [
+      "As fotos mostram só os personagens do jogo. O app não usa a câmera, o microfone nem a localização.",
+      "Na primeira vez que uma foto é salva, aparece uma verificação para adultos e depois o iOS pede permissão para adicionar ao app Fotos. Depois de permitido, as próximas são salvas sem perguntar de novo.",
+      "Essa permissão só deixa adicionar fotos. O app não vê as outras fotos do aparelho.",
+      "Você pode desativar a permissão quando quiser nos Ajustes do iOS.",
+      "Compartilhar uma foto sempre passa pela verificação para adultos. Se você compartilhar, o app ou a pessoa que escolher vai recebê-la."
+     ]
+    ],
+    [
+     "O que a Apple pode tratar",
+     "Se você usa o Fotos do iCloud ou backups do aparelho, a Apple guarda as fotos e os dados do jogo como parte desses serviços. Se você aceitou no iOS compartilhar análises com desenvolvedores, a Apple pode nos mostrar relatórios de falhas e totais de uso que não identificam você. Isso segue a política de privacidade da Apple."
+    ],
+    [
+     "Apagar os dados",
+     "Apagar o app remove os dados salvos dele no aparelho. As fotos que já estão no app Fotos continuam lá até você apagar, e backups antigos são gerenciados nos seus ajustes da Apple."
+    ],
+    [
+     "Crianças",
+     "O jogo é feito para crianças pequenas. Não pedimos nome, idade, e-mail nem qualquer outro dado pessoal. Não há bate-papo nem links para sites."
+    ],
+    [
+     "Se você nos escrever",
+     "Se você enviar um e-mail para {mail}, recebemos o seu endereço e a sua mensagem. Usamos apenas para responder, e você pode pedir que sejam apagados. Por favor, não envie dados pessoais da criança."
+    ],
+    [
+     "Mudanças",
+     "Se esta política mudar, vamos atualizar esta página e a data acima."
+    ]
+   ]
+  },
+  "support": {
+   "title": "Suporte",
+   "date": "Pimolu World para iPhone e iPad · Requer iOS 15 ou posterior",
+   "sections": [
+    [
+     "Fale conosco",
+     "Dúvidas, problemas ou ideias? Escreva para {mail}. Ajuda saber o modelo do aparelho, a versão do iOS e o que aconteceu logo antes do problema."
+    ],
+    [
+     "Está sem som",
+     "Confira o botão de som no jogo, aumente o volume e veja se o aparelho não está no modo silencioso."
+    ],
+    [
+     "Uma foto não foi salva",
+     "Abra os Ajustes do iOS, procure Pimolu World e permita adicionar ao app Fotos. Veja também se há espaço livre no aparelho."
+    ],
+    [
+     "Os looks e os quartos ficam guardados?",
+     "Sim, tudo é salvo automaticamente no aparelho. Eles não passam sozinhos para outro aparelho, e apagar o app apaga tudo."
+    ],
+    [
+     "Como mudo o idioma?",
+     "Toque no botão de idioma no jogo e escolha um dos oito idiomas."
+    ],
+    [
+     "O jogo está lento ou o aparelho esquenta",
+     "Feche outros apps, deixe o aparelho esfriar e abra o jogo de novo."
+    ],
+    [
+     "Por que aparece uma conta de multiplicação?",
+     "É uma verificação para adultos. Ela evita que crianças pequenas liberem as fotos ou compartilhem imagens sozinhas. Depois de três erros ela fecha, e é só abrir de novo."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "Idioma",
+   "pause": "Pausar movimento",
+   "pick": "Escolha um look para a Bibi",
+   "hands": [
+    "Botões grandes, pouquíssimo texto",
+    "Para quem ainda está aprendendo a ler."
+   ],
+   "faq": "Perguntas dos pais",
+   "q": [
+    [
+     "Em quais aparelhos funciona?",
+     "No iPhone e no iPad com iOS 15 ou posterior."
+    ],
+    [
+     "Precisa de internet?",
+     "Não. O jogo funciona sem internet."
+    ],
+    [
+     "Vocês coletam dados da criança?",
+     "Não. Não há anúncios, análise de uso, rastreamento nem contas. Looks, quartos e fotos ficam no aparelho."
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi de vestido rosa de princesa e coroa, acenando com as duas mãos",
+    "mai": "Mai de camiseta de coração e saia rosa, pulando de alegria",
+    "makeup": "Close de uma personagem do jogo com sombra roxa, cílios longos e adesivos de arco-íris e corações",
+    "room": "Um quarto rosa visto de cima com cama, guarda-roupa, sofá, luminárias e amigos de pelúcia",
+    "stylish": "Bibi de chapéu de palha, óculos de coração, colar e bolsa de gatinho",
+    "dance": "Bibi dançando balé com suéter arco-íris e orelhas de coelho",
+    "night": "Bibi dormindo sob um cobertor de estrelas ao lado de um ursinho, com a luminária acesa",
+    "ipad": "A tela de vestir do jogo no iPad",
+    "iphone": "A tela de maquiagem do jogo no iPhone",
+    "mochi": "Mochi, um gatinho de pelúcia creme com uma folha na cabeça",
+    "suri": "Suri, uma coelhinha de pelúcia roxa com cachecol amarelo",
+    "bo": "Bơ, um ursinho de pelúcia marrom com barriga de abacate"
+   }
+  }
+ },
+ "fr": {
+  "home": {
+   "h1": "Jeu d’habillage de princesse et maison de poupée",
+   "lead": "Pimolu World est un jeu 3D tout en douceur pour les jeunes enfants. Habille Bibi et Mai, essaie le maquillage, puis décore ta propre chambre.",
+   "get": "Télécharger dans l’App Store",
+   "soon": "Bientôt dans l’App Store",
+   "features": {
+    "dress": [
+     "Habille ta princesse",
+     "Associe robes, hauts, jupes, chaussures et coiffures, puis change toutes les couleurs, même en arc-en-ciel ou pailleté."
+    ],
+    "makeup": [
+     "Maquillage et ongles",
+     "Rouge à lèvres, blush, fard, cils, autocollants pour le visage et vernis. On efface et on recommence quand on veut."
+    ],
+    "room": [
+     "Décore ta maison de poupée",
+     "Remplis trois chambres de meubles, papier peint, sols et autocollants, ou pars d’une chambre toute prête."
+    ],
+    "accessories": [
+     "Plein d’accessoires mignons",
+     "Chapeaux, barrettes, colliers, sacs et lunettes. Portes-en plusieurs à la fois."
+    ],
+    "friends": [
+     "Des peluches à câliner",
+     "Mochi, Suri et Bơ sont doux, mignons et toujours prêts pour un câlin."
+    ],
+    "dance": [
+     "Danse et prends des photos",
+     "Danse parmi les pétales, la neige ou les bulles, prends la pose et ajoute des autocollants à la photo."
+    ]
+   },
+   "sleep": [
+    "L’heure du dodo aussi",
+    "Borde ton personnage, baisse la lumière et écoute une berceuse."
+   ],
+   "parents": {
+    "title": "Pour les parents",
+    "points": [
+     "Pas de publicité ni de compte",
+     "Aucune collecte de données : tout reste sur l’appareil",
+     "Fonctionne sans connexion internet",
+     "Huit langues",
+     "Un contrôle parental avant l’accès aux photos et le partage"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "Robe de princesse",
+   "dress_06": "Robe de fée papillon",
+   "dress_02": "Robe de fête à étoiles",
+   "dress_07": "Robe à tablier",
+   "dress_04": "Salopette en jean",
+   "top_02": "Pull arc-en-ciel"
+  },
+  "privacy": {
+   "title": "Politique de confidentialité",
+   "date": "Pimolu World pour iPhone et iPad · En vigueur depuis le 24 décembre 2026",
+   "sections": [
+    [
+     "En bref",
+     "Pimolu World ne collecte aucune donnée. Il n’y a ni publicité, ni mesure d’audience, ni suivi, ni compte. Le jeu fonctionne sans connexion internet et n’envoie rien, ni à nous ni à personne d’autre."
+    ],
+    [
+     "Ce qui est gardé sur l’appareil",
+     [
+      "Les tenues, le maquillage et les favoris",
+      "Les chambres décorées, avec une petite image de chacune",
+      "La langue choisie et le réglage du son",
+      "Ces informations servent seulement à reprendre le jeu là où il s’est arrêté. Nous ne pouvons pas les voir."
+     ]
+    ],
+    [
+     "Photos",
+     [
+      "Les photos montrent uniquement les personnages du jeu. L’app n’utilise ni l’appareil photo, ni le micro, ni la position.",
+      "La première fois qu’une photo est enregistrée, un contrôle parental s’affiche, puis iOS demande l’autorisation d’ajouter à Photos. Une fois l’accord donné, les photos suivantes sont enregistrées sans nouvelle demande.",
+      "Cette autorisation permet seulement d’ajouter des photos. L’app ne voit pas les autres photos de l’appareil.",
+      "Vous pouvez retirer l’autorisation à tout moment dans les Réglages d’iOS.",
+      "Le partage d’une photo passe toujours par le contrôle parental. Si vous la partagez, l’app ou la personne choisie la recevra."
+     ]
+    ],
+    [
+     "Ce qu’Apple peut traiter",
+     "Si vous utilisez Photos iCloud ou les sauvegardes, Apple conserve les photos et les données du jeu dans ces services. Si vous avez accepté dans iOS de partager les données d’analyse avec les développeurs, Apple peut nous montrer des rapports de plantage et des totaux d’utilisation qui ne vous identifient pas. Cela relève de la politique de confidentialité d’Apple."
+    ],
+    [
+     "Supprimer les données",
+     "Supprimer l’app efface ses données de l’appareil. Les photos déjà dans Photos y restent jusqu’à ce que vous les supprimiez, et les anciennes sauvegardes se gèrent dans vos réglages Apple."
+    ],
+    [
+     "Enfants",
+     "Le jeu est fait pour les jeunes enfants. Nous ne demandons ni nom, ni âge, ni adresse e-mail, ni aucune autre information personnelle. Il n’y a ni messagerie ni lien vers des sites web."
+    ],
+    [
+     "Si vous nous écrivez",
+     "Si vous envoyez un e-mail à {mail}, nous recevons votre adresse et votre message. Ils servent seulement à vous répondre, et vous pouvez demander leur suppression. Merci de ne pas envoyer d’informations personnelles sur votre enfant."
+    ],
+    [
+     "Modifications",
+     "Si cette politique change, nous mettrons à jour cette page et la date ci-dessus."
+    ]
+   ]
+  },
+  "support": {
+   "title": "Assistance",
+   "date": "Pimolu World pour iPhone et iPad · Nécessite iOS 15 ou version ultérieure",
+   "sections": [
+    [
+     "Nous contacter",
+     "Une question, un problème, une idée ? Écrivez à {mail}. Indiquez si possible le modèle de l’appareil, la version d’iOS et ce qui s’est passé juste avant le problème."
+    ],
+    [
+     "Il n’y a pas de son",
+     "Vérifiez le bouton du son dans le jeu, augmentez le volume et assurez-vous que l’appareil n’est pas en mode silencieux."
+    ],
+    [
+     "Une photo n’a pas été enregistrée",
+     "Ouvrez les Réglages d’iOS, cherchez Pimolu World et autorisez l’ajout à Photos. Vérifiez aussi qu’il reste de l’espace libre."
+    ],
+    [
+     "Les tenues et les chambres sont-elles conservées ?",
+     "Oui, elles sont enregistrées automatiquement sur l’appareil. Elles ne passent pas d’elles-mêmes sur un autre appareil, et supprimer l’app les efface."
+    ],
+    [
+     "Comment changer de langue ?",
+     "Touchez le bouton de langue dans le jeu et choisissez l’une des huit langues."
+    ],
+    [
+     "Le jeu est lent ou l’appareil chauffe",
+     "Fermez les autres apps, laissez l’appareil refroidir, puis rouvrez le jeu."
+    ],
+    [
+     "Pourquoi une multiplication s’affiche-t-elle ?",
+     "C’est un contrôle parental. Il évite qu’un jeune enfant autorise l’accès aux photos ou partage une image tout seul. Après trois erreurs il se ferme, et il suffit de le rouvrir."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "Langue",
+   "pause": "Arrêter l’animation",
+   "pick": "Choisis une tenue pour Bibi",
+   "hands": [
+    "De gros boutons, très peu de texte",
+    "Pour les enfants qui apprennent encore à lire."
+   ],
+   "faq": "Les questions des parents",
+   "q": [
+    [
+     "Sur quels appareils peut-on jouer ?",
+     "Sur iPhone et iPad avec iOS 15 ou version ultérieure."
+    ],
+    [
+     "Faut-il une connexion internet ?",
+     "Non. Le jeu fonctionne sans connexion internet."
+    ],
+    [
+     "Collectez-vous des données sur mon enfant ?",
+     "Non. Il n’y a ni publicité, ni mesure d’audience, ni suivi, ni compte. Les tenues, les chambres et les photos restent sur l’appareil."
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi en robe de princesse rose avec une couronne, saluant des deux mains",
+    "mai": "Mai en t-shirt cœur et jupe rose, sautant de joie",
+    "makeup": "Gros plan sur un personnage du jeu avec un fard violet, de longs cils et des autocollants arc-en-ciel et cœurs",
+    "room": "Une chambre rose vue d’en haut avec un lit, une armoire, un canapé, des lampes et des peluches",
+    "stylish": "Bibi avec un chapeau de paille, des lunettes cœur, un collier et un sac chat",
+    "dance": "Bibi danse un ballet en pull arc-en-ciel et oreilles de lapin",
+    "night": "Bibi endormie sous une couverture étoilée près d’un ourson, la lampe allumée",
+    "ipad": "L’écran d’habillage du jeu sur iPad",
+    "iphone": "L’écran de maquillage du jeu sur iPhone",
+    "mochi": "Mochi, un chaton en peluche crème avec une feuille sur la tête",
+    "suri": "Suri, une lapine en peluche violette avec une écharpe jaune",
+    "bo": "Bơ, un ourson en peluche brun au ventre en avocat"
+   }
+  }
+ },
+ "ja": {
+  "home": {
+   "h1": "プリンセスの着せ替えとドールハウスのゲーム",
+   "lead": "Pimolu World は、小さなお子さまのためのやさしい3Dゲームです。ビビとマイを着せ替えて、メイクをためして、じぶんだけのお部屋を飾りましょう。",
+   "get": "App Store でダウンロード",
+   "soon": "App Store に近日登場",
+   "features": {
+    "dress": [
+     "プリンセスの着せ替え",
+     "ドレス、トップス、スカート、くつ、髪型を組み合わせて、色も自由に変えられます。にじ色やキラキラもあります。"
+    ],
+    "makeup": [
+     "メイクとネイル",
+     "リップ、チーク、アイシャドウ、まつげ、フェイスシール、ネイル。いつでも落としてやり直せます。"
+    ],
+    "room": [
+     "ドールハウスの模様替え",
+     "家具、かべ紙、ゆか、シールで3つのお部屋を飾れます。見本のお部屋からも始められます。"
+    ],
+    "accessories": [
+     "かわいいアクセサリーがいっぱい",
+     "ぼうし、ヘアクリップ、ネックレス、バッグ、めがね。一度にいくつもつけられます。"
+    ],
+    "friends": [
+     "ぬいぐるみをぎゅっ",
+     "モチ、スーリ、ボーはふわふわで、いつでも抱っこを待っています。"
+    ],
+    "dance": [
+     "ダンスと写真",
+     "花びらや雪、シャボン玉の中でおどって、ポーズを決めて、写真にシールをつけましょう。"
+    ]
+   },
+   "sleep": [
+    "おやすみの時間も",
+    "キャラクターにふとんをかけて、明かりを落とし、子守唄を聞けます。"
+   ],
+   "parents": {
+    "title": "保護者の方へ",
+    "points": [
+     "広告なし、アカウント登録なし",
+     "データ収集なし。すべて端末の中に保存",
+     "インターネットなしで遊べます",
+     "8つの言語に対応",
+     "写真の許可と共有の前に保護者の確認"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "ふわふわ プリンセスドレス",
+   "dress_06": "ちょうちょの ようせいドレス",
+   "dress_02": "キラキラ ほしの ドレス",
+   "dress_07": "エプロン ワンピース",
+   "dress_04": "デニムの オーバーオール",
+   "top_02": "にじの セーター"
+  },
+  "privacy": {
+   "title": "プライバシーポリシー",
+   "date": "Pimolu World（iPhone・iPad版） · 2026年12月24日から適用",
+   "sections": [
+    [
+     "概要",
+     "Pimolu World はデータを一切収集しません。広告、利用状況の分析、トラッキング、アカウントはありません。インターネットにつながなくても動作し、当方にも第三者にも何も送信しません。"
+    ],
+    [
+     "端末に保存されるもの",
+     [
+      "コーデ、メイク、お気に入り",
+      "飾りつけたお部屋と、その小さな見本画像",
+      "選んだ言語と音の設定",
+      "これらは続きから遊ぶためだけに保存されます。当方が見ることはできません。"
+     ]
+    ],
+    [
+     "写真",
+     [
+      "写真に写るのはゲームのキャラクターだけです。カメラ、マイク、位置情報は使いません。",
+      "初めて写真を保存するときは保護者の確認が表示され、続いて iOS が「写真」への追加の許可を求めます。許可すると、次からは確認なしで保存されます。",
+      "この許可でできるのは写真の追加だけです。端末にあるほかの写真は見られません。",
+      "許可は iOS の「設定」でいつでも取り消せます。",
+      "写真の共有には毎回、保護者の確認が必要です。共有した写真は、選んだアプリや相手に渡ります。"
+     ]
+    ],
+    [
+     "Apple が扱う場合があるもの",
+     "iCloud 写真や端末のバックアップを使っている場合、写真とゲームのデータはそのサービスの一部として Apple に保存されます。iOS で開発者への解析データの共有を許可している場合、個人を特定しないクラッシュ報告や利用の合計値を Apple が当方に表示することがあります。これらには Apple のプライバシーポリシーが適用されます。"
+    ],
+    [
+     "データの削除",
+     "アプリを削除すると、端末に保存されたゲームのデータも消えます。「写真」に保存済みの写真は、ご自身で削除するまで残ります。過去のバックアップは Apple の設定で管理できます。"
+    ],
+    [
+     "お子さまについて",
+     "このゲームは小さなお子さまのために作られています。名前、年齢、メールアドレスなどの個人情報は尋ねません。チャットやウェブサイトへのリンクもありません。"
+    ],
+    [
+     "お問い合わせをいただいた場合",
+     "{mail} にメールを送ると、メールアドレスと内容が当方に届きます。返信のためだけに使い、ご希望があれば削除します。お子さまの個人情報は送らないでください。"
+    ],
+    [
+     "変更",
+     "このポリシーを変更するときは、このページと上の日付を更新します。"
+    ]
+   ]
+  },
+  "support": {
+   "title": "サポート",
+   "date": "Pimolu World（iPhone・iPad版） · iOS 15以降が必要です",
+   "sections": [
+    [
+     "お問い合わせ",
+     "ご質問、不具合、ご意見は {mail} までお送りください。機種名、iOS のバージョン、問題が起きる直前の操作を書いていただけると助かります。"
+    ],
+    [
+     "音が出ない",
+     "ゲーム内の音ボタンを確認し、音量を上げて、端末が消音モードになっていないかお確かめください。"
+    ],
+    [
+     "写真が保存されない",
+     "iOS の「設定」で Pimolu World を開き、「写真」への追加を許可してください。空き容量もご確認ください。"
+    ],
+    [
+     "コーデやお部屋は残りますか？",
+     "はい、端末に自動で保存されます。ほかの端末へ自動で移ることはなく、アプリを削除すると消えます。"
+    ],
+    [
+     "言語を変えるには？",
+     "ゲーム内の言語ボタンをタップし、8つの言語から選んでください。"
+    ],
+    [
+     "動きが遅い、端末が熱くなる",
+     "ほかのアプリを閉じ、端末を冷ましてから、もう一度ゲームを開いてください。"
+    ],
+    [
+     "かけ算の問題が出るのはなぜ？",
+     "保護者の確認画面です。小さなお子さまが一人で写真の許可や共有をしないようにしています。3回まちがえると閉じますが、もう一度開けます。"
+    ]
+   ]
+  },
+  "extra": {
+   "language": "言語",
+   "pause": "動きを止める",
+   "pick": "ビビの服をえらぶ",
+   "hands": [
+    "大きなボタン、少ない文字",
+    "文字を習い始めたお子さまにも使いやすくしました。"
+   ],
+   "faq": "保護者の方からのご質問",
+   "q": [
+    [
+     "どの端末で遊べますか？",
+     "iOS 15以降の iPhone と iPad で遊べます。"
+    ],
+    [
+     "インターネットは必要ですか？",
+     "いいえ。インターネットにつながなくても遊べます。"
+    ],
+    [
+     "子どものデータを集めていますか？",
+     "いいえ。広告、利用状況の分析、トラッキング、アカウントはありません。コーデ、お部屋、写真は端末の中だけに保存されます。"
+    ]
+   ],
+   "friends": [
+    "モチ",
+    "スーリ",
+    "ボー"
+   ],
+   "alt": {
+    "bibi": "ピンクのプリンセスドレスとかんむりで両手をふるビビ",
+    "mai": "ハートのTシャツとピンクのスカートでジャンプするマイ",
+    "makeup": "紫のアイシャドウ、長いまつげ、にじとハートのシールをつけたキャラクターの顔",
+    "room": "上から見たピンクのお部屋。ベッド、クローゼット、ソファ、ランプ、ぬいぐるみがあります",
+    "stylish": "麦わらぼうし、ハートのめがね、ネックレス、ねこのバッグをつけたビビ",
+    "dance": "にじのセーターとうさぎの耳でバレエをおどるビビ",
+    "night": "ランプのそばで、くまのぬいぐるみと星のふとんで眠るビビ",
+    "ipad": "iPad で開いた着せ替え画面",
+    "iphone": "iPhone で開いたメイク画面",
+    "mochi": "頭に葉っぱをのせたクリーム色のねこのぬいぐるみ、モチ",
+    "suri": "黄色いマフラーをした紫のうさぎのぬいぐるみ、スーリ",
+    "bo": "おなかがアボカドの茶色いくまのぬいぐるみ、ボー"
+   }
+  }
+ },
+ "ko": {
+  "home": {
+   "h1": "공주 옷입히기와 인형집 꾸미기 게임",
+   "lead": "Pimolu World는 어린아이를 위한 포근한 3D 게임이에요. 비비와 마이에게 옷을 입히고, 화장도 해 보고, 나만의 방을 꾸며 보세요.",
+   "get": "App Store에서 다운로드",
+   "soon": "App Store에 곧 출시",
+   "features": {
+    "dress": [
+     "공주 옷입히기",
+     "원피스, 상의, 치마, 신발, 머리 모양을 고르고 색도 마음껏 바꿔요. 무지개색과 반짝이도 있어요."
+    ],
+    "makeup": [
+     "메이크업과 네일",
+     "립, 볼 터치, 아이섀도, 속눈썹, 얼굴 스티커, 손톱. 언제든 지우고 다시 할 수 있어요."
+    ],
+    "room": [
+     "인형집 방꾸미기",
+     "가구, 벽지, 바닥, 스티커로 방 세 개를 꾸며요. 미리 꾸며진 방으로 시작해도 좋아요."
+    ],
+    "accessories": [
+     "귀여운 액세서리 가득",
+     "모자, 머리핀, 목걸이, 가방, 안경. 한 번에 여러 개를 할 수 있어요."
+    ],
+    "friends": [
+     "안아 주고 싶은 인형 친구",
+     "모치, 수리, 보는 폭신폭신하고 언제나 안아 주기를 기다려요."
+    ],
+    "dance": [
+     "춤추고 사진 찍기",
+     "꽃잎과 눈, 비눗방울 속에서 춤추고, 포즈를 잡고, 사진에 스티커를 붙여요."
+    ]
+   },
+   "sleep": [
+    "잠잘 시간도 있어요",
+    "캐릭터에게 이불을 덮어 주고, 불빛을 낮추고, 자장가를 들어요."
+   ],
+   "parents": {
+    "title": "부모님께",
+    "points": [
+     "광고도 계정도 없습니다",
+     "데이터를 수집하지 않으며 모두 기기에만 저장됩니다",
+     "인터넷 연결 없이 놀 수 있습니다",
+     "여덟 가지 언어를 지원합니다",
+     "사진 권한과 공유 앞에 부모님 확인이 있습니다"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "풍성한 공주 드레스",
+   "dress_06": "나비 요정 드레스",
+   "dress_02": "반짝이는 별 드레스",
+   "dress_07": "앞치마 원피스",
+   "dress_04": "멜빵 청바지",
+   "top_02": "무지개 스웨터"
+  },
+  "privacy": {
+   "title": "개인정보 처리방침",
+   "date": "Pimolu World(iPhone, iPad용) · 2026년 12월 24일부터 적용",
+   "sections": [
+    [
+     "요약",
+     "Pimolu World는 어떤 데이터도 수집하지 않습니다. 광고, 사용 분석, 추적, 계정이 없습니다. 인터넷 연결 없이 작동하며 저희나 다른 누구에게도 아무것도 보내지 않습니다."
+    ],
+    [
+     "기기에 저장되는 것",
+     [
+      "옷차림, 화장, 즐겨찾기",
+      "꾸민 방과 각 방의 작은 미리보기 그림",
+      "선택한 언어와 소리 설정",
+      "이 정보는 이어서 놀 수 있도록 저장할 뿐이며, 저희는 볼 수 없습니다."
+     ]
+    ],
+    [
+     "사진",
+     [
+      "사진에는 게임 속 캐릭터만 나옵니다. 카메라, 마이크, 위치를 사용하지 않습니다.",
+      "처음 사진을 저장할 때 부모님 확인이 나타나고, 이어서 iOS가 사진 앱에 추가할 권한을 묻습니다. 허용한 뒤에는 다시 묻지 않고 저장합니다.",
+      "이 권한은 사진을 추가하는 데만 쓰입니다. 기기의 다른 사진은 볼 수 없습니다.",
+      "권한은 iOS 설정에서 언제든지 끌 수 있습니다.",
+      "사진을 공유할 때는 항상 부모님 확인을 거칩니다. 공유하면 선택한 앱이나 사람이 사진을 받습니다."
+     ]
+    ],
+    [
+     "Apple이 처리할 수 있는 것",
+     "iCloud 사진이나 기기 백업을 사용하면 Apple이 해당 서비스의 일부로 사진과 게임 데이터를 보관합니다. iOS에서 개발자와 분석 데이터 공유를 허용했다면 Apple이 개인을 식별하지 않는 오류 보고서와 사용 합계를 저희에게 보여 줄 수 있습니다. 이는 Apple의 개인정보 처리방침을 따릅니다."
+    ],
+    [
+     "데이터 삭제",
+     "앱을 삭제하면 기기에 저장된 게임 데이터도 지워집니다. 사진 앱에 이미 저장된 사진은 직접 삭제할 때까지 남으며, 예전 백업은 Apple 설정에서 관리합니다."
+    ],
+    [
+     "어린이",
+     "이 게임은 어린아이를 위해 만들었습니다. 이름, 나이, 이메일 등 어떤 개인정보도 묻지 않습니다. 채팅이나 웹사이트로 가는 링크도 없습니다."
+    ],
+    [
+     "저희에게 메일을 보내실 때",
+     "{mail}으로 메일을 보내시면 주소와 내용이 저희에게 전달됩니다. 답장하는 데만 사용하며, 삭제를 요청하실 수 있습니다. 아이의 개인정보는 보내지 말아 주세요."
+    ],
+    [
+     "변경",
+     "이 방침이 바뀌면 이 페이지와 위의 날짜를 고치겠습니다."
+    ]
+   ]
+  },
+  "support": {
+   "title": "지원",
+   "date": "Pimolu World(iPhone, iPad용) · iOS 15 이상 필요",
+   "sections": [
+    [
+     "문의하기",
+     "질문, 문제, 의견이 있으시면 {mail}으로 메일을 보내 주세요. 기기 모델, iOS 버전, 문제가 생기기 직전에 한 일을 알려 주시면 도움이 됩니다."
+    ],
+    [
+     "소리가 나지 않아요",
+     "게임의 소리 버튼을 확인하고, 음량을 높이고, 기기가 무음 모드인지 확인해 주세요."
+    ],
+    [
+     "사진이 저장되지 않아요",
+     "iOS 설정에서 Pimolu World를 찾아 사진 추가를 허용해 주세요. 저장 공간이 남아 있는지도 확인해 주세요."
+    ],
+    [
+     "옷차림과 방은 계속 남아 있나요?",
+     "네, 기기에 자동으로 저장됩니다. 다른 기기로 저절로 옮겨지지는 않으며, 앱을 삭제하면 함께 지워집니다."
+    ],
+    [
+     "언어는 어떻게 바꾸나요?",
+     "게임에서 언어 버튼을 누르고 여덟 가지 언어 중 하나를 고르세요."
+    ],
+    [
+     "게임이 느리거나 기기가 뜨거워져요",
+     "다른 앱을 닫고 기기를 식힌 다음 게임을 다시 열어 주세요."
+    ],
+    [
+     "왜 곱셈 문제가 나오나요?",
+     "부모님 확인 화면입니다. 어린아이가 혼자 사진 권한을 주거나 사진을 공유하지 않도록 합니다. 세 번 틀리면 닫히며, 다시 열면 됩니다."
+    ]
+   ]
+  },
+  "extra": {
+   "language": "언어",
+   "pause": "움직임 멈추기",
+   "pick": "비비의 옷을 골라요",
+   "hands": [
+    "큰 버튼, 아주 적은 글자",
+    "글자를 배우는 중인 아이에게 맞췄습니다."
+   ],
+   "faq": "부모님이 자주 묻는 질문",
+   "q": [
+    [
+     "어떤 기기에서 할 수 있나요?",
+     "iOS 15 이상의 iPhone과 iPad에서 할 수 있습니다."
+    ],
+    [
+     "인터넷이 필요한가요?",
+     "아니요. 인터넷 연결 없이 놀 수 있습니다."
+    ],
+    [
+     "아이의 데이터를 수집하나요?",
+     "아니요. 광고, 사용 분석, 추적, 계정이 없습니다. 옷차림과 방, 사진은 기기에만 저장됩니다."
+    ]
+   ],
+   "friends": [
+    "모치",
+    "수리",
+    "보"
+   ],
+   "alt": {
+    "bibi": "분홍 공주 드레스와 왕관을 하고 두 손을 흔드는 비비",
+    "mai": "하트 티셔츠와 분홍 치마를 입고 신나게 뛰는 마이",
+    "makeup": "보라색 아이섀도, 긴 속눈썹, 무지개와 하트 스티커를 한 캐릭터의 얼굴",
+    "room": "위에서 본 분홍 방. 침대, 옷장, 소파, 램프, 인형 친구들이 있어요",
+    "stylish": "밀짚모자, 하트 안경, 목걸이, 고양이 가방을 한 비비",
+    "dance": "무지개 스웨터와 토끼 귀를 하고 발레를 추는 비비",
+    "night": "램프 옆에서 곰 인형과 함께 별무늬 이불을 덮고 자는 비비",
+    "ipad": "iPad에서 연 옷 입히기 화면",
+    "iphone": "iPhone에서 연 화장 화면",
+    "mochi": "머리에 잎사귀가 있는 크림색 고양이 인형 모치",
+    "suri": "노란 목도리를 한 보라색 토끼 인형 수리",
+    "bo": "배가 아보카도인 갈색 곰 인형 보"
+   }
+  }
+ },
+ "zh-Hans": {
+  "home": {
+   "h1": "公主换装与娃娃屋布置游戏",
+   "lead": "Pimolu World 是一款适合幼儿的温柔3D游戏。给 Bibi 和 Mai 换装，试试化妆，再布置属于自己的小房间。",
+   "get": "在 App Store 下载",
+   "soon": "即将登陆 App Store",
+   "features": {
+    "dress": [
+     "公主换装",
+     "搭配连衣裙、上衣、裙子、鞋子和发型，颜色随心换，还有彩虹和闪粉效果。"
+    ],
+    "makeup": [
+     "化妆和美甲",
+     "口红、腮红、眼影、睫毛、脸部贴纸和指甲，随时擦掉重来。"
+    ],
+    "room": [
+     "布置娃娃屋",
+     "用家具、墙纸、地板和贴纸布置三个房间，也可以从样板房间开始。"
+    ],
+    "accessories": [
+     "可爱配饰随心搭",
+     "帽子、发夹、项链、包包和眼镜，可以同时佩戴多件。"
+    ],
+    "friends": [
+     "抱抱毛绒朋友",
+     "Mochi、Suri 和 Bơ 软软的、甜甜的，随时等你来抱。"
+    ],
+    "dance": [
+     "跳舞和拍照",
+     "在花瓣、雪花或泡泡中跳舞，摆好姿势，给照片加上贴纸。"
+    ]
+   },
+   "sleep": [
+    "还有睡觉时间",
+    "给角色盖好被子，调暗灯光，听一首摇篮曲。"
+   ],
+   "parents": {
+    "title": "致家长",
+    "points": [
+     "没有广告，无需账号",
+     "不收集数据，一切只保存在设备上",
+     "不联网也能玩",
+     "支持八种语言",
+     "申请照片权限和分享之前有家长验证"
+    ]
+   }
+  },
+  "outfits": {
+   "dress_01": "蓬蓬公主裙",
+   "dress_06": "蝴蝶仙女裙",
+   "dress_02": "亮晶晶星星礼服",
+   "dress_07": "田园围裙裙",
+   "dress_04": "牛仔背带裤",
+   "top_02": "彩虹毛衣"
+  },
+  "privacy": {
+   "title": "隐私政策",
+   "date": "Pimolu World（iPhone 和 iPad 版） · 自2026年12月24日起生效",
+   "sections": [
+    [
+     "概要",
+     "Pimolu World 不收集任何数据。没有广告、使用分析、跟踪，也没有账号。游戏无需联网即可运行，不会向我们或任何其他人发送任何内容。"
+    ],
+    [
+     "保存在设备上的内容",
+     [
+      "搭配、妆容和收藏",
+      "布置好的房间，以及每个房间的小预览图",
+      "所选语言和声音设置",
+      "这些信息只用于让孩子接着上次继续玩，我们无法看到。"
+     ]
+    ],
+    [
+     "照片",
+     [
+      "照片里只有游戏角色。应用不使用相机、麦克风或位置信息。",
+      "第一次保存照片时会先出现家长验证，然后 iOS 会询问是否允许添加到“照片”。允许之后，后续照片会直接保存，不再询问。",
+      "这项权限只能添加照片，应用看不到设备上的其他照片。",
+      "你可以随时在 iOS 的“设置”中关闭这项权限。",
+      "每次分享照片都需要先通过家长验证。分享后，你选择的应用或联系人会收到照片。"
+     ]
+    ],
+    [
+     "Apple 可能处理的内容",
+     "如果你使用 iCloud 照片或设备备份，Apple 会在这些服务中保存照片和游戏数据。如果你在 iOS 中同意与开发者共享分析数据，Apple 可能会向我们显示不能识别你身份的崩溃报告和使用总数。这些内容适用 Apple 的隐私政策。"
+    ],
+    [
+     "删除数据",
+     "删除应用即可清除设备上保存的游戏数据。已存入“照片”的图片会保留，直到你自行删除；旧的设备备份可在你的 Apple 设置中管理。"
+    ],
+    [
+     "儿童",
+     "这款游戏是为幼儿制作的。我们不会询问姓名、年龄、邮箱或任何其他个人信息。游戏中没有聊天功能，也没有通往网站的链接。"
+    ],
+    [
+     "如果你写信给我们",
+     "如果你发送邮件到 {mail}，我们会收到你的邮箱地址和邮件内容，仅用于回复你，你也可以要求我们删除。请不要发送孩子的个人信息。"
+    ],
+    [
+     "变更",
+     "如果本政策有变化，我们会更新本页面和上方的日期。"
+    ]
+   ]
+  },
+  "support": {
+   "title": "支持",
+   "date": "Pimolu World（iPhone 和 iPad 版） · 需要 iOS 15 或更高版本",
+   "sections": [
+    [
+     "联系我们",
+     "有疑问、遇到问题或有建议？请写信到 {mail}。请尽量告诉我们设备型号、iOS 版本，以及出现问题之前的操作。"
+    ],
+    [
+     "没有声音",
+     "请检查游戏里的声音按钮，调高音量，并确认设备没有处于静音模式。"
+    ],
+    [
+     "照片没有保存",
+     "打开 iOS 的“设置”，找到 Pimolu World，允许添加到“照片”。也请确认设备还有可用空间。"
+    ],
+    [
+     "搭配和房间会保留吗？",
+     "会，它们会自动保存在设备上。数据不会自动转移到其他设备，删除应用后也会一并删除。"
+    ],
+    [
+     "怎样更换语言？",
+     "点一下游戏里的语言按钮，从八种语言中选择一种。"
+    ],
+    [
+     "游戏变慢或设备发热",
+     "关闭其他应用，让设备冷却一会儿，再重新打开游戏。"
+    ],
+    [
+     "为什么会出现乘法题？",
+     "这是家长验证，防止幼儿自行允许照片权限或分享照片。答错三次会关闭，重新打开即可。"
+    ]
+   ]
+  },
+  "extra": {
+   "language": "语言",
+   "pause": "暂停动画",
+   "pick": "给 Bibi 挑一套衣服",
+   "hands": [
+    "按钮大，文字少",
+    "适合正在学认字的孩子。"
+   ],
+   "faq": "家长常问的问题",
+   "q": [
+    [
+     "可以在哪些设备上玩？",
+     "iOS 15 或更高版本的 iPhone 和 iPad。"
+    ],
+    [
+     "需要联网吗？",
+     "不需要，不联网也能玩。"
+    ],
+    [
+     "会收集孩子的数据吗？",
+     "不会。没有广告、使用分析、跟踪，也没有账号。搭配、房间和照片只保存在设备上。"
+    ]
+   ],
+   "friends": [
+    "Mochi",
+    "Suri",
+    "Bơ"
+   ],
+   "alt": {
+    "bibi": "Bibi 穿着粉色公主裙、戴着皇冠挥舞双手",
+    "mai": "Mai 穿着爱心 T 恤和粉色裙子开心地跳起来",
+    "makeup": "游戏角色的脸部特写，紫色眼影、长睫毛、彩虹和爱心贴纸",
+    "room": "从上方看到的粉色房间，有床、衣柜、沙发、台灯和毛绒朋友",
+    "stylish": "Bibi 戴着草帽、爱心眼镜、项链和小猫包",
+    "dance": "Bibi 穿着彩虹毛衣、戴着兔耳朵跳芭蕾",
+    "night": "台灯亮着，Bibi 盖着星星被子和小熊一起睡觉",
+    "ipad": "iPad 上的换装画面",
+    "iphone": "iPhone 上的化妆画面",
+    "mochi": "头上长着叶子的奶油色小猫玩偶 Mochi",
+    "suri": "戴着黄围巾的紫色兔子玩偶 Suri",
+    "bo": "肚子像牛油果的棕色小熊玩偶 Bơ"
+   }
+  }
+ }
+}

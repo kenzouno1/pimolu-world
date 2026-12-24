@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pimolu.resagroup.vn/sitemap.xml
